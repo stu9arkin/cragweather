@@ -503,20 +503,6 @@
     "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Alchemy&type=all"
   },
   {
-    "id": "way/317577270",
-    "name": "Aldery Cliff",
-    "lat": 53.193927,
-    "lon": -1.8553902,
-    "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Aldery%20Cliff&type=all"
-  },
-  {
-    "id": "node/937793769",
-    "name": "Aldery Edge",
-    "lat": 53.1940743,
-    "lon": -1.8552933,
-    "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Aldery%20Edge&type=all"
-  },
-  {
     "id": "node/14246334823",
     "name": "Alex's Crack",
     "lat": 53.1450652,
@@ -18985,6 +18971,9 @@
     "name": "Subluminal",
     "lat": 50.5911295,
     "lon": -1.9614261,
+    "climbingStyles": [
+      "trad"
+    ],
     "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Subluminal&type=all"
   },
   {
