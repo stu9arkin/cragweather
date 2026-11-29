@@ -4328,8 +4328,8 @@
   {
     "id": "way/196011190",
     "name": "Cratcliff Tor",
-    "lat": 53.157814,
-    "lon": -1.660823,
+    "lat": 53.1578261,
+    "lon": -1.66083,
     "description": "Some big rocks",
     "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Cratcliff%20Tor&type=all"
   },
@@ -21686,6 +21686,14 @@
       "sport"
     ],
     "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=To%20the%20Wobbly%20Block&type=all"
+  },
+  {
+    "id": "node/13252598390",
+    "name": "Toby's Barn",
+    "lat": 52.6521266,
+    "lon": -1.6427909,
+    "description": "An indoor play centre for children with indoor climbing walls",
+    "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Toby's%20Barn&type=all"
   },
   {
     "id": "node/14245354973",
