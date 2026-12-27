@@ -23837,13 +23837,6 @@
     "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Yarncliff%20Edge&type=all"
   },
   {
-    "id": "way/697984562",
-    "name": "Yarncliff Quarry",
-    "lat": 53.3104859,
-    "lon": -1.6179752,
-    "ukcSearchUrl": "https://www.ukclimbing.com/logbook/search/?sort=score&query=Yarncliff%20Quarry&type=all"
-  },
-  {
     "id": "node/14230326975",
     "name": "Yates' Layaway",
     "lat": 53.2705824,
